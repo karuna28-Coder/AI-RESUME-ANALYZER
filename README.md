@@ -42,7 +42,19 @@ cd AI-RESUME-ANALYZER
 pip install -r requirements.txt
 streamlit run app.py
 ```
+## 📸 Application Screenshots
 
+### Executive Analytics Dashboard
+
+![Dashboard](images/dashboard.png)
+
+### Skill Analysis & Career Guidance
+
+![Skills](images/skills.png)
+
+### Personalized Learning Roadmap
+
+![Roadmap](images/roadmap.png)
 ## 👨‍💻 Author
 
 **Karuna Belli**
